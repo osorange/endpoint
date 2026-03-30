@@ -26,12 +26,12 @@
     ],
     "bootstrap_endpoints": [
         {
-            "url": "https://pd-bs-03.btfull.info/api/v3/bootstrap/manifest",
+            "url": "https://raw.githubusercontent.com/osorange/endpoint/refs/heads/main/imchat",
             "priority": 80,
             "pins_ref": "bootstrap_a"
         },
         {
-            "url": "https://pd-bs-02.btfull.info/api/v3/bootstrap/manifest",
+            "url": "https://raw.githubusercontent.com/osorange/endpoint/refs/heads/main/imchat",
             "priority": 100,
             "pins_ref": "bootstrap_a"
         }
