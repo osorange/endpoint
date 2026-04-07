@@ -10,17 +10,7 @@
     "api_endpoints": [
         {
             "base_url": "https://im.chatos.top",
-            "priority": 60,
-            "pins_ref": "api_prod_b"
-        },
-        {
-            "base_url": "https://im1.chatos.top",
-            "priority": 80,
-            "pins_ref": "api_prod_b"
-        },
-        {
-            "base_url": "https://im2.chatos.top",
-            "priority": 70,
+            "priority": 100,
             "pins_ref": "api_prod_b"
         }
     ],
@@ -31,7 +21,7 @@
             "pins_ref": "bootstrap_a"
         },
         {
-            "url": "https://raw.githubusercontent.com/osorange/endpoint/refs/heads/main/imchat",
+            "url": "https://cdn.jsdelivr.net/gh/osorange/endpoint@main/imchat",
             "priority": 100,
             "pins_ref": "bootstrap_a"
         }
